@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Usuario · AM Control Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="sidebar-icon">🏛️</div>
+    <div class="sidebar-brand-text">
+      <div class="name">AM CONTROL CENTER</div>
+      <div class="sub">TECNICA5 · Manual de usuario</div>
+    </div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Introducción</div>
+    <a href="#intro" class="nav-link active">
+      <div class="dot" style="background:#3b82f6"></div> ¿Qué es esta app?
+    </a>
+    <a href="#pantallas" class="nav-link">
+      <div class="dot" style="background:#8b949e"></div> Pantallas principales
+    </a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Funciones</div>
+    <a href="#inicio" class="nav-link">
+      <div class="dot" style="background:#3b82f6"></div> 1 · Inicio (Dashboard)
+    </a>
+    <a href="#docentes" class="nav-link">
+      <div class="dot" style="background:#a855f7"></div> 2 · Docentes
+    </a>
+    <a href="#novedades" class="nav-link">
+      <div class="dot" style="background:#ef4444"></div> 3 · Novedades
+    </a>
+    <a href="#asistencia" class="nav-link">
+      <div class="dot" style="background:#22c55e"></div> 4 · Asistencia
+    </a>
+    <a href="#informes" class="nav-link">
+      <div class="dot" style="background:#f59e0b"></div> 5 · Informes
+    </a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Referencia</div>
+    <a href="#acciones" class="nav-link">
+      <div class="dot" style="background:#8b949e"></div> Acciones rápidas
+    </a>
+    <a href="#notifs" class="nav-link">
+      <div class="dot" style="background:#8b949e"></div> Notificaciones
+    </a>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- HERO -->
+  <div class="hero" id="intro">
+    <div class="hero-badge">📋 Manual de Usuario · v1.0</div>
+    <h1>AM <span>Control</span><br>Center</h1>
+    <p class="hero-desc">
+      Sistema de gestión de personal docente para la Prosecretaría de la institución TECNICA5. Permite registrar asistencias, faltas, licencias y suplencias en tiempo real.
+    </p>
+    <div class="hero-chips">
+      <span class="chip chip-green">✓ Asistencia</span>
+      <span class="chip chip-red">✓ Faltas</span>
+      <span class="chip chip-amber">✓ Licencias</span>
+      <span class="chip chip-blue">✓ Suplencias</span>
+      <span class="chip chip-purple">✓ Informes</span>
+    </div>
+  </div>
+
+  <!-- PANTALLAS -->
+  <section class="section" id="pantallas">
+    <div class="section-header">
+      <div class="section-num" style="background:#3b82f618;color:#60a5fa">🗺️</div>
+      <h2>Pantallas principales <small>Navegación por la barra inferior</small></h2>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon" style="background:#3b82f618;color:#60a5fa;">🏠</div>
+        <div class="card-title">Inicio</div>
+        <div class="card-desc">Dashboard con resumen del día, alertas, novedades y movimientos recientes.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:#a855f718;color:#c084fc;">👥</div>
+        <div class="card-title">Docentes</div>
+        <div class="card-desc">Nómina completa del personal. Buscar, agregar, editar y eliminar docentes.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:#ef444418;color:#f87171;">📅</div>
+        <div class="card-title">Novedades</div>
+        <div class="card-desc">Registro de faltas, licencias activas y suplencias asignadas.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:#22c55e18;color:#4ade80;">🕐</div>
+        <div class="card-title">Asistencia</div>
+        <div class="card-desc">Registro diario de presencia. Filtrar por fecha y consultar historial.</div>
+      </div>
+    </div>
+
+    <div class="card" style="grid-column:1/-1">
+      <div class="card-icon" style="background:#f59e0b18;color:#fbbf24;">📊</div>
+      <div class="card-title">Informes</div>
+      <div class="card-desc">Estadísticas generales: totales de faltas por docente y licencias activas en curso.</div>
+    </div>
+
+    <div class="tip-box" style="margin-top:20px">
+      <strong>🔔 Barra de navegación inferior:</strong> Tocá los íconos en la parte baja de la pantalla para moverse entre secciones. El ícono activo se resalta en azul.
+    </div>
+  </section>
+
+  <!-- INICIO -->
+  <section class="section" id="inicio">
+    <div class="section-header">
+      <div class="section-num" style="background:#3b82f618;color:#60a5fa">1</div>
+      <h2>Pantalla de Inicio <small>Dashboard diario</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:24px;">Al abrir la app, aparece el panel principal con toda la información del día de un vistazo.</p>
+
+    <!-- MOCK UI -->
+    <div class="mock-bar">
+      <div class="mock-topbar">
+        <div>
+          <div class="mock-title">AM CONTROL CENTER · TECNICA5</div>
+          <div class="mock-sub">Gestión de personal</div>
+        </div>
+        <div style="font-size:18px;cursor:pointer">🔔</div>
+      </div>
+      <div class="mock-body">
+        <div style="background:linear-gradient(135deg,#1e3a5f,#1e40af);border-radius:12px;padding:18px;margin-bottom:4px">
+          <div style="font-size:12px;color:#93c5fd;margin-bottom:4px">Jueves 29 de mayo</div>
+          <div style="font-size:18px;font-weight:700;margin-bottom:10px">Buen día 👋</div>
+          <div style="font-size:11px;color:#bfdbfe;margin-bottom:14px">Prosecretaría · AM CONTROL CENTER</div>
+          <div class="mock-stat-row">
+            <div class="mock-stat" style="background:#ffffff18">
+              <div class="mock-stat-val" style="color:#4ade80">2</div>
+              <div class="mock-stat-lbl" style="color:#d1fae5">Presentes</div>
+            </div>
+            <div class="mock-stat" style="background:#ffffff18">
+              <div class="mock-stat-val" style="color:#f87171">1</div>
+              <div class="mock-stat-lbl" style="color:#fecaca">Faltas</div>
+            </div>
+            <div class="mock-stat" style="background:#ffffff18">
+              <div class="mock-stat-val" style="color:#60a5fa">1</div>
+              <div class="mock-stat-lbl" style="color:#bfdbfe">Licencias</div>
+            </div>
+          </div>
+        </div>
+        <div class="mock-alert" style="background:#f59e0b15;border:1px solid #f59e0b40;color:#fbbf24;font-size:12px">
+          ⚠️ 1 hora(s) sin cubrir hoy. <strong>Asignar suplencia.</strong>
+        </div>
+        <div style="font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-top:4px">Acciones rápidas</div>
+        <div class="mock-quick-grid">
+          <div class="mock-quick" style="background:#22c55e18;color:#4ade80">✓ Asistencia</div>
+          <div class="mock-quick" style="background:#ef444418;color:#f87171">✗ Falta</div>
+          <div class="mock-quick" style="background:#f59e0b18;color:#fbbf24">📄 Licencia</div>
+          <div class="mock-quick" style="background:#3b82f618;color:#60a5fa">👤 Suplencia</div>
+        </div>
+      </div>
+      <div class="mock-nav">
+        <div class="mock-nav-tab active">🏠<br>Inicio</div>
+        <div class="mock-nav-tab">👥<br>Docentes</div>
+        <div class="mock-nav-tab">📅<br>Novedades</div>
+        <div class="mock-nav-tab">🕐<br>Asistencia</div>
+        <div class="mock-nav-tab">📊<br>Informes</div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Leer el panel superior (Hero)</div>
+          <div class="step-desc">Muestra la fecha actual, y tres contadores: <strong>Presentes</strong> (docentes con asistencia registrada hoy), <strong>Faltas</strong> (faltas del día) y <strong>Licencias</strong> (licencias activas en curso).</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Revisar las alertas</div>
+          <div class="step-desc">Debajo del panel aparecen alertas automáticas:<br>
+            — 🟡 <em>Advertencia</em>: hay horas sin cubrir, hay que asignar suplente.<br>
+            — 🔵 <em>Información</em>: hay docentes con licencia activa.
+          </div>
+          <div class="step-note note-warn">⚠️ Si aparece una advertencia de horas sin cubrir, ir a <strong>Acciones rápidas → Suplencia</strong> para asignar un reemplazante.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Usar las Acciones rápidas</div>
+          <div class="step-desc">Cuatro botones de acceso directo para registrar desde el Inicio sin tener que navegar a otra pantalla:
+            <br>🟢 <strong>Asistencia</strong> · 🔴 <strong>Falta</strong> · 🟡 <strong>Licencia</strong> · 🔵 <strong>Suplencia</strong>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">4</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Ver novedades y movimientos del día</div>
+          <div class="step-desc">Más abajo aparecen las <strong>Novedades de hoy</strong> (asistencias y faltas del día) y los <strong>Últimos movimientos</strong> con el historial reciente de toda la nómina.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCENTES -->
+  <section class="section" id="docentes">
+    <div class="section-header">
+      <div class="section-num" style="background:#a855f718;color:#c084fc">2</div>
+      <h2>Docentes <small>Nómina del personal</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:28px;">Desde aquí se administra el listado completo de docentes: se puede buscar, filtrar, agregar nuevos, editar datos o eliminar un registro.</p>
+
+    <div class="mock-bar" style="margin-bottom:28px">
+      <div class="mock-body">
+        <div style="background:var(--bg3);border-radius:10px;padding:10px 14px;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px">
+          🔍 Buscar docente…
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <span style="background:var(--accent);color:white;padding:4px 12px;border-radius:100px;font-size:12px">Todos</span>
+          <span style="background:var(--bg3);color:var(--muted);padding:4px 12px;border-radius:100px;font-size:12px">Mañana</span>
+          <span style="background:var(--bg3);color:var(--muted);padding:4px 12px;border-radius:100px;font-size:12px">Tarde</span>
+          <span style="background:var(--bg3);color:var(--muted);padding:4px 12px;border-radius:100px;font-size:12px">Vespertino</span>
+        </div>
+        <div class="mock-row">
+          <div class="mock-avatar" style="background:#4338CA">RC</div>
+          <div class="mock-row-text"><div class="t">Ramírez, Carlos</div><div class="s">Matemática · Mañana</div></div>
+          <div style="display:flex;gap:6px;margin-left:auto">
+            <span style="background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:5px 8px;font-size:12px;cursor:pointer">✏️</span>
+            <span style="background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:5px 8px;font-size:12px;cursor:pointer">🗑️</span>
+          </div>
+        </div>
+        <div class="mock-row">
+          <div class="mock-avatar" style="background:#0D9488">LA</div>
+          <div class="mock-row-text"><div class="t">López, Ana</div><div class="s">Lengua · Mañana</div></div>
+          <div style="display:flex;gap:6px;margin-left:auto">
+            <span style="background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:5px 8px;font-size:12px;cursor:pointer">✏️</span>
+            <span style="background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:5px 8px;font-size:12px;cursor:pointer">🗑️</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin-bottom:20px">Cómo agregar un docente nuevo</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Tocar el botón ＋ (FAB)</div>
+          <div class="step-desc">En la pantalla Docentes, aparece un botón azul circular con un <strong>+</strong> en la esquina inferior derecha. Tocarlo abre el formulario de nuevo docente.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Completar los datos</div>
+          <div class="step-desc">Completar el formulario que aparece desde abajo:</div>
+          <div class="field-list">
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Apellido</span>
+              <span class="field-desc">Apellido del docente. Obligatorio.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Nombre</span>
+              <span class="field-desc">Nombre del docente. Obligatorio.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Legajo</span>
+              <span class="field-desc">Número de legajo. Si se deja vacío, se asigna automáticamente.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Materia</span>
+              <span class="field-desc">Asignatura o área que dicta.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Turno</span>
+              <span class="field-desc">Mañana, Tarde o Vespertino.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Teléfono</span>
+              <span class="field-desc">Número de contacto.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Guardar</div>
+          <div class="step-desc">Tocar <strong>Guardar</strong>. Aparece un mensaje de confirmación y el docente queda en la lista.</div>
+          <div class="step-note note-ok">✓ Se muestra un mensaje de confirmación ("Docente agregado ✓") en la parte inferior de la pantalla.</div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin:24px 0 20px">Editar o eliminar un docente</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle" style="background:#f59e0b30;border-color:#f59e0b;color:#fbbf24">✏️</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Editar</div>
+          <div class="step-desc">Tocar el ícono de <strong>lápiz</strong> en la fila del docente. Se abre el mismo formulario con los datos cargados para modificarlos. Al terminar, tocar <strong>Guardar</strong>.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle" style="background:#ef444420;border-color:#ef4444;color:#f87171">🗑️</div></div>
+        <div class="step-content">
+          <div class="step-title">Eliminar</div>
+          <div class="step-desc">Tocar el ícono de <strong>papelera</strong>. Aparece una confirmación. Al aceptar, el docente se elimina del sistema.</div>
+          <div class="step-note note-warn">⚠️ Esta acción no se puede deshacer. Eliminar un docente también borra sus registros asociados.</div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin:24px 0 16px">Buscar y filtrar</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Herramienta</th><th>Cómo usarla</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>🔍 Barra de búsqueda</td><td>Escribir apellido, nombre o materia. Los resultados se filtran en tiempo real.</td></tr>
+          <tr><td>Chips de turno</td><td>Tocar <strong>Mañana</strong>, <strong>Tarde</strong> o <strong>Vespertino</strong> para mostrar solo ese turno. Tocar <strong>Todos</strong> para quitar el filtro.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- NOVEDADES -->
+  <section class="section" id="novedades">
+    <div class="section-header">
+      <div class="section-num" style="background:#ef444418;color:#f87171">3</div>
+      <h2>Novedades <small>Faltas · Licencias · Suplencias</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:28px;">Esta sección tiene tres pestañas. Se cambia tocando el nombre de cada pestaña en la barra superior.</p>
+
+    <!-- FALTAS -->
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin-bottom:16px">🔴 Registrar una Falta</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Abrir el formulario</div>
+          <div class="step-desc">Desde el Inicio → botón rojo <strong>Falta</strong>, o desde Novedades → pestaña Faltas → botón <strong>+</strong>.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Completar los datos</div>
+          <div class="field-list">
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Docente</span>
+              <span class="field-desc">Seleccionar de la lista.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Fecha</span>
+              <span class="field-desc">Por defecto es hoy. Cambiar si corresponde a otro día.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Tipo</span>
+              <span class="field-desc">Injustificada / Justificada / Tardanza.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Motivo</span>
+              <span class="field-desc">Descripción del motivo de la falta.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">¿Cubierta?</span>
+              <span class="field-desc">No / Sí / Parcialmente. Indica si el horario fue cubierto por un suplente.</span>
+            </div>
+          </div>
+          <div class="step-note note-warn">⚠️ Si se elige <strong>No (sin cubrir)</strong>, el sistema generará una alerta en el Dashboard para recordar asignar suplente.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Tocar Registrar</div>
+          <div class="step-desc">La falta queda guardada y aparece en la lista con una etiqueta de color según el tipo.</div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- LICENCIAS -->
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin:24px 0 16px">🟡 Registrar una Licencia</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Abrir el formulario</div>
+          <div class="step-desc">Desde el Inicio → botón amarillo <strong>Licencia</strong>, o desde Novedades → pestaña Licencias.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Completar los datos</div>
+          <div class="field-list">
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Docente</span>
+              <span class="field-desc">Seleccionar de la lista.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Tipo de licencia</span>
+              <span class="field-desc">Enfermedad / Maternidad o Paternidad / Estudio o Capacitación / Familiar a cargo / Gremial / Sin goce de haberes / Otra.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Desde / Hasta</span>
+              <span class="field-desc">Rango de fechas de la licencia.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Observaciones</span>
+              <span class="field-desc">Notas adicionales, número de certificado, etc.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Tocar Guardar</div>
+          <div class="step-desc">La licencia queda en estado <strong>Activa</strong> y se refleja en el Dashboard y en Informes.</div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- SUPLENCIAS -->
+    <h3 style="font-family:'Syne',sans-serif;font-size:17px;margin:24px 0 16px">🔵 Asignar una Suplencia</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Abrir el formulario</div>
+          <div class="step-desc">Desde el Inicio → botón azul <strong>Suplencia</strong>, o desde Novedades → pestaña Suplencias.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Completar los datos</div>
+          <div class="field-list">
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Docente titular</span>
+              <span class="field-desc">El docente que está ausente (seleccionar de la lista).</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Docente suplente</span>
+              <span class="field-desc">Nombre y apellido del reemplazante. Escribir manualmente.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Desde</span>
+              <span class="field-desc">Fecha de inicio de la suplencia.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Hasta</span>
+              <span class="field-desc">Fecha de fin estimada.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Motivo</span>
+              <span class="field-desc">Falta injustificada / Licencia médica / Licencia por maternidad / Licencia de estudio / Otra.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Tocar Asignar</div>
+          <div class="step-desc">La suplencia queda registrada como <strong>Activa</strong>. Si había una alerta de horas sin cubrir, esta se resuelve.</div>
+          <div class="step-note note-ok">✓ La suplencia aparece en la pestaña Suplencias y en el panel de Informes.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASISTENCIA -->
+  <section class="section" id="asistencia">
+    <div class="section-header">
+      <div class="section-num" style="background:#22c55e18;color:#4ade80">4</div>
+      <h2>Asistencia <small>Registro diario</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:28px;">Esta pantalla muestra los registros de asistencia filtrados por fecha. Se puede consultar cualquier día anterior y también agregar nuevas asistencias.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"><div class="step-circle">1</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Seleccionar una fecha</div>
+          <div class="step-desc">Al entrar a la pantalla, se muestra la fecha de hoy. Tocar el selector de fecha para ver otro día y consultar el historial.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">2</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Ver los registros del día</div>
+          <div class="step-desc">Aparece una lista con cada registro: nombre del docente, estado (Presente / Tardanza / Ausente), hora de entrada y observaciones.</div>
+
+          <div class="mock-bar" style="margin-top:12px">
+            <div class="mock-body">
+              <div class="mock-row">
+                <div class="mock-avatar" style="background:#4338CA">RC</div>
+                <div class="mock-row-text">
+                  <div class="t">Ramírez, Carlos</div>
+                  <div class="s">07:30 hs · Sin observaciones</div>
+                </div>
+                <span class="mock-badge" style="background:#22c55e20;color:#4ade80">Presente</span>
+              </div>
+              <div class="mock-row">
+                <div class="mock-avatar" style="background:#0D9488">LA</div>
+                <div class="mock-row-text">
+                  <div class="t">López, Ana</div>
+                  <div class="s">07:50 hs · 15 min tarde</div>
+                </div>
+                <span class="mock-badge" style="background:#f59e0b20;color:#fbbf24">Tardanza</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">3</div><div class="step-connector"></div></div>
+        <div class="step-content">
+          <div class="step-title">Agregar un registro nuevo</div>
+          <div class="step-desc">Tocar el botón <strong>+</strong> (esquina inferior derecha) o usar el acceso rápido del Dashboard. Se abre el formulario:</div>
+          <div class="field-list">
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Docente</span>
+              <span class="field-desc">Seleccionar de la lista desplegable.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Fecha</span>
+              <span class="field-desc">Por defecto la fecha actual. Modificar si es necesario.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Hora entrada</span>
+              <span class="field-desc">Hora de llegada del docente. Se carga automáticamente con la hora actual.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-yes">REQ</span>
+              <span class="field-name">Estado</span>
+              <span class="field-desc">Presente / Tardanza / Ausente.</span>
+            </div>
+            <div class="field-item">
+              <span class="field-req req-no">OPC</span>
+              <span class="field-name">Observación</span>
+              <span class="field-desc">Nota libre (ej: "llegó 20 min tarde por paro de transporte").</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"><div class="step-circle">4</div></div>
+        <div class="step-content">
+          <div class="step-title">Tocar Registrar</div>
+          <div class="step-desc">El registro queda guardado y se refleja en el Dashboard inmediatamente.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFORMES -->
+  <section class="section" id="informes">
+    <div class="section-header">
+      <div class="section-num" style="background:#f59e0b18;color:#fbbf24">5</div>
+      <h2>Informes <small>Estadísticas del personal</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:28px;">Esta pantalla es de solo lectura. Muestra un resumen estadístico calculado automáticamente a partir de los datos cargados.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div style="font-size:28px;font-family:'Syne',sans-serif;font-weight:800;color:var(--text);margin-bottom:4px">5</div>
+        <div style="font-size:12px;color:var(--muted)">Total docentes</div>
+      </div>
+      <div class="card">
+        <div style="font-size:28px;font-family:'Syne',sans-serif;font-weight:800;color:#f87171;margin-bottom:4px">3</div>
+        <div style="font-size:12px;color:var(--muted)">Faltas totales</div>
+      </div>
+      <div class="card">
+        <div style="font-size:28px;font-family:'Syne',sans-serif;font-weight:800;color:#60a5fa;margin-bottom:4px">1</div>
+        <div style="font-size:12px;color:var(--muted)">Licencias activas</div>
+      </div>
+      <div class="card">
+        <div style="font-size:28px;font-family:'Syne',sans-serif;font-weight:800;color:#4ade80;margin-bottom:4px">2</div>
+        <div style="font-size:12px;color:var(--muted)">Asistencias hoy</div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Syne',sans-serif;font-size:16px;margin-bottom:12px">Qué muestra esta pantalla</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Bloque</th><th>Descripción</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Contadores superiores</strong></td>
+            <td>Total de docentes, faltas acumuladas, licencias activas y suplencias activas.</td>
+          </tr>
+          <tr>
+            <td><strong>Faltas por docente</strong></td>
+            <td>Ranking de docentes con más faltas. Los colores indican cantidad: 🟢 1 falta · 🟡 2 faltas · 🔴 3 o más faltas.</td>
+          </tr>
+          <tr>
+            <td><strong>Licencias activas</strong></td>
+            <td>Lista de todos los docentes con licencia vigente, tipo y fecha de finalización.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tip-box" style="margin-top:20px">
+      <strong>💡 Los datos se actualizan automáticamente</strong> cada vez que se carga, edita o elimina un registro en cualquier otra sección.
+    </div>
+  </section>
+
+  <!-- ACCIONES RÁPIDAS -->
+  <section class="section" id="acciones">
+    <div class="section-header">
+      <div class="section-num" style="background:#8b949e18;color:#8b949e">⚡</div>
+      <h2>Acciones rápidas <small>Resumen de referencia</small></h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Botón</th><th>Color</th><th>Qué hace</th><th>Dónde encontrarlo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Asistencia</strong></td>
+            <td><span class="chip chip-green" style="font-size:11px">Verde</span></td>
+            <td>Registra la presencia de un docente (con hora y estado)</td>
+            <td>Inicio · Pantalla Asistencia (botón +)</td>
+          </tr>
+          <tr>
+            <td><strong>Falta</strong></td>
+            <td><span class="chip chip-red" style="font-size:11px">Rojo</span></td>
+            <td>Registra una inasistencia (justificada, injustificada o tardanza)</td>
+            <td>Inicio · Novedades → Faltas</td>
+          </tr>
+          <tr>
+            <td><strong>Licencia</strong></td>
+            <td><span class="chip chip-amber" style="font-size:11px">Amarillo</span></td>
+            <td>Abre una licencia con fechas y tipo</td>
+            <td>Inicio · Novedades → Licencias</td>
+          </tr>
+          <tr>
+            <td><strong>Suplencia</strong></td>
+            <td><span class="chip chip-blue" style="font-size:11px">Azul</span></td>
+            <td>Asigna un docente suplente para cubrir una ausencia</td>
+            <td>Inicio · Novedades → Suplencias</td>
+          </tr>
+          <tr>
+            <td><strong>Nuevo docente</strong></td>
+            <td><span class="chip chip-purple" style="font-size:11px">Azul +</span></td>
+            <td>Agrega un docente a la nómina</td>
+            <td>Pantalla Docentes (botón +)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- NOTIFICACIONES -->
+  <section class="section" id="notifs">
+    <div class="section-header">
+      <div class="section-num" style="background:#ef444418;color:#f87171">🔔</div>
+      <h2>Notificaciones <small>Campana en la barra superior</small></h2>
+    </div>
+
+    <p style="color:var(--muted);margin-bottom:20px;">El ícono de campana (🔔) en la esquina superior derecha muestra un punto rojo cuando hay alertas pendientes.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Alerta</th><th>Qué significa</th><th>Acción recomendada</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>⚠️ Horas sin cubrir</td>
+            <td>Hay una falta registrada sin suplente asignado para hoy.</td>
+            <td>Ir a Inicio → Suplencia y asignar un reemplazante.</td>
+          </tr>
+          <tr>
+            <td>ℹ️ Licencias activas</td>
+            <td>Uno o más docentes tienen licencia activa en este momento.</td>
+            <td>Verificar si tienen suplente asignado en Novedades → Suplencias.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tip-box" style="margin-top:20px">
+      <strong>Cerrar una alerta:</strong> Las alertas desaparecen automáticamente cuando se resuelve la situación (se asigna el suplente o finaliza la licencia). No hace falta cerrarlas manualmente.
+    </div>
+
+    <hr>
+
+    <div style="text-align:center;padding:40px 20px;color:var(--muted);">
+      <div style="font-size:32px;margin-bottom:12px">🏛️</div>
+      <div style="font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:var(--text)">AM CONTROL CENTER · TECNICA5</div>
+      <div style="font-size:12px;margin-top:4px">Manual de usuario · Prosecretaría</div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Highlight active nav link on scroll
+  const sections = document.querySelectorAll('.section, .hero');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(l => {
+          l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
